@@ -1,5 +1,3 @@
-# How to launch kafka
-
 In this meeting we finally fount out a good configuration for kafka and manage to launch it.
 
 ## To correctly launch kafka is necesary having some considerations in mind:
