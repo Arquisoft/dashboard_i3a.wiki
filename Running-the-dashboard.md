@@ -1,6 +1,6 @@
 # Running the dashboard
 
-Running the dashboard we will simulate the creation of Proposals, Votes and Comments in real time using Apache Kafka.
+Running the dashboard we will show the information to the Council Staff after simulating the creation of Proposals, Votes and Comments in real time using Apache Kafka.
 
 ## Time to run the application!
 
