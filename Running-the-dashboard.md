@@ -1,6 +1,8 @@
 # Running the dashboard
 
-Running the dashboard we will show the information to the Council Staff after simulating the creation of Proposals, Votes and Comments in real time using Apache Kafka.
+Running the dashboard we will offer a dashboard to the Council staff, councilmen and other authorities of the city in order that they view the evolution of the participation system in real time. 
+
+The dashboard updates the information dynamically and in real time without user interaction. It reflects the changes that are produced through a small testing simulator that generate random events such as Proposals, Votes and Comments to the Kafka Stream.
 
 ## Time to run the application!
 
