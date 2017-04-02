@@ -1,3 +1,7 @@
+# Running the dashboard
+
+Running the dashboard we will simulate the creation of Proposals, Votes and Comments in real time using Apache Kafka.
+
 ## Time to run the application!
 
 1. First, you will have to follow the tutorial where we explain [how to lunch Kafka](https://github.com/Arquisoft/dashboard_i3a/wiki/How-to-launch-kafka).
